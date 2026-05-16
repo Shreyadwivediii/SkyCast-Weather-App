@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyCast - Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="app-wrapper">
+        <div class="card">
+
+            <div class="app-header">
+                <p class="tag">Live Weather</p>
+                <h1>SkyCast</h1>
+                <p class="subtitle">Check the weather of any city instantly</p>
+            </div>
+
+            <div class="search">
+                <input type="text" placeholder="Search city..." spellcheck="false">
+                <button>
+                    <img src="search.png" alt="Search">
+                </button>
+            </div>
+
+            <p class="error-msg">Please enter a valid city name</p>
+
+            <div class="weather">
+                <img src="rain.png" alt="Weather Icon" class="weather-icon">
+
+                <h2 class="temp">22°C</h2>
+                <h3 class="city">New York</h3>
+                <p class="condition">Weather condition</p>
+
+                <div class="details">
+                    <div class="info-box">
+                        <img src="humidity.png" alt="Humidity">
+                        <div>
+                            <p class="humidity">50%</p>
+                            <span>Humidity</span>
+                        </div>
+                    </div>
+
+                    <div class="info-box">
+                        <img src="wind.png" alt="Wind Speed">
+                        <div>
+                            <p class="wind">15 km/h</p>
+                            <span>Wind Speed</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <p class="footer">Made by Shreya</p>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
